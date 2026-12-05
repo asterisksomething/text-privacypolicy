@@ -6,7 +6,7 @@ description: Quick Notes — Capture Anything, Anywhere
 
 # Privacy Policy
 
-**Last Updated: November 24, 2026**
+**Last Updated: December 5, 2026**
 
 *TXT ("asterisk text") is a notes app that keeps your notes as plain text files in your own storage. It does not require an account and does not collect your personal information on servers operated by the developer. This Privacy Policy explains how information is handled when you use *TXT on iPhone, iPad, Mac, and Apple Watch.
 
@@ -25,9 +25,9 @@ Because they are regular files in your own storage, you can open, copy, move, ba
 
 Each notebook is a folder in that storage, and each page is one of these files. A page you write or draw on also has a handwriting file, kept with the note's attachments, that holds your strokes; the words read from your handwriting are saved in the note's own text.
 
-*TXT also keeps some information alongside your notes in the same storage, so it is the same on all your devices: each notebook's settings (its title, cover, paper, fonts and layout, the order of its pages, and its worn look, described below), the order of the notebooks on your shelf, each page's own paper settings, which alerts you've already seen, the tags you use, your favorites, notes in Recently Deleted, your templates, a list of files that could not be imported, with the reason, and **Recovered Changes** — versions of a note that could not be saved to it (for example, when the note changed on another device at the same time), kept as separate notes so nothing is lost, with the reason each was kept. When a note changes on two devices at once and *TXT combines the two sets of changes, it keeps a copy of both versions for 30 days in a hidden folder in the same storage, so the combined note can be checked or corrected. A copy of each note's attachments and a search index are kept in the app's private storage on each device, and edits made before your library has finished opening are held there briefly (**Pending Changes**) until they are saved to your notes. Each device also keeps, in its private storage, the recent versions of the notes it saved (used to combine edits made on two devices), handwriting not yet saved to its note (never for an encrypted note), previews of your attachments and web links so notes open quickly, and the **My Handwriting** font if you make one. These never leave the device.
+*TXT also keeps some information alongside your notes in the same storage, so it is the same on all your devices: each notebook's settings (its title, cover, paper, fonts and layout, the order of its pages, and its worn look, described below), the order of the notebooks on your shelf, each page's own paper settings, which alerts you've already seen, the tags you use, your favorites, notes in Recently Deleted, your templates, a list of files that could not be imported, with the reason, and **Recovered Changes** — versions of a note that could not be saved to it (for example, when the note changed on another device at the same time), kept as separate notes so nothing is lost, with the reason each was kept. When a note changes on two devices at once and *TXT combines the two sets of changes, it keeps a copy of both versions for 30 days in a hidden folder in the same storage, so the combined note can be checked or corrected. A copy of each note's attachments and a search index are kept in the app's private storage on each device, and edits made before your library has finished opening are held there briefly (**Pending Changes**) until they are saved to your notes. Each device also keeps, in its private storage, the recent versions of the notes it saved (used to combine edits made on two devices), handwriting not yet saved to its note (never for an encrypted note), previews of your attachments and web links so notes open quickly, what search has read in your photos, PDFs and drawings (see **Search in Photos, PDFs, and Drawings**), and the **My Handwriting** font if you make one. These never leave the device.
 
-If you turn on **Show Drawings in Other Apps**, each page you write or draw on also saves a picture of its handwriting in your storage, linked in the note's file, so other apps can show it. Encrypted notes never get one.
+*TXT also keeps a picture of what is written on each page in a hidden folder in the same storage, so a page shows its writing at once on every device as you turn to it. Encrypted notes never get one, and a note's pictures are removed when it is deleted or encrypted.
 
 ### Handwriting
 
@@ -35,7 +35,7 @@ If you turn on **Show Drawings in Other Apps**, each page you write or draw on a
 
 ### Notebooks' Worn Look
 
-If you turn on **Cover Wears With Use** or **Pages Wear With Use** for a notebook, *TXT counts how often that notebook is opened and closed, its page turns, and how much its cover has been rubbed, along with when it became a notebook. These counts are kept in the notebook's settings in your storage, each device's separately, and are used only to draw the notebook's worn look. *TXT never uses health, motion, or location data for this.
+If you turn on **Wear with Use** for a notebook, *TXT counts how often that notebook is opened and closed, its page turns, and how much its cover has been rubbed, along with when it became a notebook. These counts are kept in the notebook's settings in your storage, each device's separately, and are used only to draw the notebook's worn cover. *TXT never uses health, motion, or location data for this.
 
 ### Encrypted Notes
 
@@ -43,7 +43,7 @@ You can encrypt any note except your pinned note, or a whole notebook, which enc
 
 * **Your notes key**, which the key for each note is made from, is kept in your device's keychain. When iCloud Keychain is on, Apple syncs it, end-to-end encrypted, to your other devices, so they can open your encrypted notes too.
 * **Your notes password** is never stored. A copy of your notes key, locked with your password, is kept in a hidden file in your library, so a device without the key can open encrypted notes once you type the password. The developer cannot see or recover your notes password, and cannot open your encrypted notes.
-* **While a note is unlocked**, its text is decrypted only in the app's memory, and its attachments are decrypted into the app's private cache on that device so they can be shown. Those copies are deleted when the note locks. No previews of an encrypted note's attachments are kept.
+* **While a note is unlocked**, its text is decrypted only in the app's memory, and its attachments are decrypted into the app's private cache on that device so they can be shown. Those copies, and any made to share or preview the note while it was unlocked, are deleted when the note locks. No previews of an encrypted note's attachments are kept.
 * **When you encrypt a note**, *TXT deletes its unencrypted attachments from your library (they don't go to Recently Deleted) and the older saved versions of its file. Each of your devices also deletes the recent versions of the note it kept, the next time *TXT there reads your notes. Copies made before the note was encrypted aren't changed: a backup, a copy in another app, a recovered version in **Recovered Changes**, or a combined note's earlier versions (removed after 30 days).
 * **Encrypted notes are left out** of Spotlight, widgets, Siri and Shortcuts, and the share sheet's list of notes. Search in *TXT finds them by title only, or not at all if you turn off **Show Titles** in **Settings → Encrypted Notes**.
 
@@ -69,6 +69,12 @@ Apple's speech recognition turns your words into text, both for dictation and wh
 ### Text Recognition
 
 When you use **Extract Text**, write by hand, or import a photo or scanned PDF, *TXT reads the text in the image or handwriting using Apple's Vision framework, on your device. Nothing is sent anywhere for this.
+
+### Search in Photos, PDFs, and Drawings
+
+So search can find them, *TXT reads the text in your notes' photos, scans and PDFs, and notes what each photo shows (words such as "dog" or "beach"), using Apple's Vision framework on your device. Where Apple Intelligence is turned on, the model on your device also describes each photo, and what you've drawn on a page, in a sentence and a few keywords. This happens in the background, and nothing is sent anywhere for it.
+
+What is read or described is kept in the app's private storage on that device only: it is not added to your notes' files and is not synced through iCloud, so each device reads its own copies. It is removed once the photo, file or page it came from is deleted or its note is encrypted. Encrypted notes' attachments and drawings are never read or described.
 
 ### Importing Files
 
